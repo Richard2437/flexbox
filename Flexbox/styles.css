@@ -1,0 +1,73 @@
+body {
+
+    background-color: #f1baba; 
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.list-wrapper {
+    max-width: 400px; /* Ancho */
+    margin: 40px auto;
+    background-color: #ffffff;
+    border-radius: 10px; /* Esquinas*/
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Sombra elegante */
+    padding: 0;
+}
+
+
+.list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.list .list-item {
+    display: flex;
+    align-items: center; /* Centrado vertical de imagen y texto */
+    padding: 15px 20px;
+    border-bottom: 1px solid #e0e0e0; /* Separador sutil */
+    transition: background-color 0.3s ease; /* Transición suave */
+}
+
+/* Efecto creativo: Ligeros cambios al pasar el ratón */
+.list .list-item:hover {
+    background-color: #f8f8ff; /* Fondo muy claro al pasar el ratón */
+    cursor: pointer;
+}
+
+.list .list-item:last-child {
+    border-bottom: none; 
+}
+
+/* list item image wrapper */
+.list .list-item__image {
+    flex-shrink: 0;
+    width: 80px;
+    height: 80px;
+    margin-right: 15px;
+}
+
+.list .list-item__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+   
+}
+
+/* list item content */
+.list .list-item__content {
+    flex-grow: 1;
+}
+
+.list .list-item__content h4 {
+    margin: 0 0 5px 0;
+    font-size: 1.1em;
+    color: #2c3e50; /*nombres */
+}
+
+.list .list-item__content p {
+    margin: 0;
+    font-size: 0.9em;
+    color: #17bfc586; /*dirección */
+}
